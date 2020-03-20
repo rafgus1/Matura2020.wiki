@@ -25,4 +25,35 @@ tylko z mleka owczego,
 z mieszanki składającej się z 80% mleka owczego i 20% mleka krowiego, 
 z mieszanki składającej się z 60% mleka owczego i 40% mleka krowiego. 
 
-Treść zadania w formacie PDF
+Poprawne rozwiązania:
+Zadanie 1.
+41 406 l
+
+Zadanie 2.
+8 360 sztuk
+
+Zadanie 3.
+2014-05-04
+50 dni
+
+Zadanie 4.
+miesiąc		liczba serów sprzedanych
+kwiecień	72
+maj		1626
+czerwiec	1656
+lipiec		1628
+sierpień	1243
+wrzesień	586
+ 
+
+Zadanie 5.
+744
+
+Zadanie 6.
+mieszanka mlek	liczba oscypków
+tylko owcze	6811
+20% krowiego	8470
+40% krowiego	11298
+
+
+[Treść zadania w formacie PDF](https://github.com/rafgus1/Matura2020/blob/master/tresc_zadania.pdf)
