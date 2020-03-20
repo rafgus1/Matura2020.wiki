@@ -8,3 +8,6 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 
 12.03.2020
 [Zadanie U-977](https://github.com/rafgus1/Matura2020/wiki/Zadanie-U-977)
+
+12.03.2020
+[Zadanie GPW](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Gie%C5%82da-papier%C3%B3w-warto%C5%9Bciowych)
