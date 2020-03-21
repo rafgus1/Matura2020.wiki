@@ -14,3 +14,6 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 
 19.03.2020
 [Zadanie Hasła](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Has%C5%82a)
+
+19.03.2020
+[Zadanie Klucz Afoniczny](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Klucz-Afoniczny)
