@@ -26,4 +26,4 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 [Zadanie szyfr](https://github.com/rafgus1/Matura2020/wiki/Zadanie-szyfr)
 
 19.03.2020
-[](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Szyfr-Vigen%C3%A8re%E2%80%99a)
+[Zadanie Szyfr Vigenère’a](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Szyfr-Vigen%C3%A8re%E2%80%99a)
