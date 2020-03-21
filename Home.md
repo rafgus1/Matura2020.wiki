@@ -1,5 +1,7 @@
 Poniżej zamieszczone będą zadania do pracy zdalnej
 
+**Zadanie z dnia 12.03.2020 do rozwiązania za pomocą języka programowania lub excel**
+
 12.03.2020
 [Zadanie oscypki](https://github.com/rafgus1/Matura2020/wiki/Zadanie-oscypki)
 
@@ -12,8 +14,14 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 12.03.2020
 [Zadanie GPW](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Gie%C5%82da-papier%C3%B3w-warto%C5%9Bciowych)
 
+**Zadanie z dnia 19.03.2020 do rozwiązania za pomocą języka programowania**
+
 19.03.2020
 [Zadanie Hasła](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Has%C5%82a)
 
 19.03.2020
 [Zadanie Klucz Afoniczny](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Klucz-Afoniczny)
+
+19.03.2020
+[Zadanie szyfr](https://github.com/rafgus1/Matura2020/wiki/Zadanie-szyfr)
+
