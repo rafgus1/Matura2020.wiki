@@ -1,4 +1,4 @@
-[Pliki z danymi do zadania](https://github.com/rafgus1/Matura2020/blob/master/Archiwum.zip)
+[Pliki z danymi do zadania](https://github.com/rafgus1/Matura2020/blob/master/Archiwum_KA.zip)
 
 Dany jest tekst złożony ze słów zbudowanych z małych liter alfabetu angielskiego. Metoda szyfrowania afinicznego — dla której kluczem szyfrującym są dwie liczby całkowite A i B — polega na wykonaniu kolejno następujących operacji: • zastąpienia kolejnych liter alfabetu liczbami od 0 do 25: 'a' przez 0, 'b' przez 1, 'c' przez 2 itd. według przyporządkowania przedstawionego w poniższej tabeli: 
 
