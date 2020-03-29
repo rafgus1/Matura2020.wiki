@@ -39,3 +39,5 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 26.03.2020
 [Rozwiązanie do zadania wybory w Python](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-wybory-w-Python)
 
+26.03.2020
+[Rozwiązanie do zadania wybory w C++](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-zadania-wybory-w-C--)
