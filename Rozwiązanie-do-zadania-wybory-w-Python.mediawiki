@@ -1,15 +1,16 @@
-<pre><code>import matplotlib.pyplot as plt
+<pre>
+
+import matplotlib.pyplot as plt
 plik = open('dane_wybory.txt')
 dane = []
 suma = []
-
 for linia in plik:  #odczyt danych z pliku i ich formatowanie
     linia=linia.strip().split()
     okreg=linia[0]  #pobranie nazy okręgu
     linia=[int(l) for l in linia[1:]] #zamiana tekstu na liczby bez okręgu
     linia.insert(0, okreg) #dodanie na początku okręgu
-    dane.append(linia) #dodanie sformatowanych danych do zbioru
-    
+    dane.append(linia) #dodanie sformatowanych danych do zbioru    
+
 def zad1(tab):
     x, y = [],[]
     for i in range(0,len(tab)):
@@ -56,7 +57,6 @@ def zad3(tab):
                 mandaty_max[i]=mandaty[i]
     for i in range(0, len(mandaty_max)):
         print("K",i+1,":",mandaty_max[i])
-    
 
 def zad4(tab):
     print("Mandaty przyznane standardowo")
@@ -67,8 +67,7 @@ def zad4(tab):
             mandaty_przyznane[i]+=mandaty[i]
     for i in range(0, len(mandaty_przyznane)):
         print("K",i+1,":",mandaty_przyznane[i])
-#przygotowanie danych dla regionów
-    regiony=[]
+    regiony=[] #przygotowanie danych dla regionów
     region=tab[0][1:]
     i=1
     for miasto in tab[1:]:
@@ -98,8 +97,8 @@ def zad5():
         for i in range(int(glosy/2), 1, -1):
             if ile_mandatow([i, glosy-i],mandaty)[0]<mandaty/2:
                 print("Minimalna liczba wyborców",i+1,"do uzyskania",int(mandaty/2),"mandatów.")
-                break
-            
+                break         
+
 print("Zadanie 1")
 zad1(dane)
 print("Zadanie 2")
@@ -109,4 +108,4 @@ zad3(dane)
 print("Zadanie 4")
 zad4(dane)
 print("Zadanie 5")
-zad5()</code>/<pre>
+zad5()</pre>
