@@ -109,4 +109,4 @@ zad3(dane)
 print("Zadanie 4")
 zad4(dane)
 print("Zadanie 5")
-zad5()</code></pre>
+zad5()</code>/<pre>
