@@ -35,3 +35,7 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 
 26.03.2020
 [Rozwiązanie do zadania U-977](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-U-997)
+
+26.03.2020
+[Rozwiązanie do zadania wybory w Python](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-wybory-w-Python)
+
