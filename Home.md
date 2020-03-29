@@ -28,5 +28,10 @@ Poniżej zamieszczone będą zadania do pracy zdalnej
 19.03.2020
 [Zadanie Szyfr Vigenère’a](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Szyfr-Vigen%C3%A8re%E2%80%99a)
 
+**26.03.2020 Rozwiązania do zadań z dnia 12.03.2020**
+
 26.03.2020
 [Rozwiązanie do zadania oscypki](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Oscypki)
+
+26.03.2020
+[Rozwiązanie do zadania U-977](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-U-997)
