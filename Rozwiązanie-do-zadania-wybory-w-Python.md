@@ -1,4 +1,4 @@
-import matplotlib.pyplot as plt
+<pre><code>import matplotlib.pyplot as plt
 plik = open('dane_wybory.txt')
 dane = []
 suma = []
@@ -109,4 +109,4 @@ zad3(dane)
 print("Zadanie 4")
 zad4(dane)
 print("Zadanie 5")
-zad5()
+zad5()</code></pre>
