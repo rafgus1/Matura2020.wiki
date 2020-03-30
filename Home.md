@@ -45,3 +45,8 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 26.03.2020
 [Rozwiązanie do zadania GPW](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Gie%C5%82da-papier%C3%B3w-warto%C5%9Bciowych)
+
+**26.03.2020 Rozwiązania do zadań z dnia 19.03.2020**
+
+26.03.2020
+[Rozwiązanie do zadania Hasła w języku Python](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Has%C5%82a-w-j%C4%99zyku-Python)
