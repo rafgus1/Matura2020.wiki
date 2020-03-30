@@ -40,9 +40,9 @@ void zad1(){
  for(i=0;i<nokr;i++)
     for(j=0;j<nkom;j++)
         tabsum[i]+= tab[i][j];
- out << "Zadanie 1: " << endl;
+ cout << "Zadanie 1: " << endl;
  for(i=0;i<nokr;i++)
-    out << naz[i] << ": " << tabsum[i] << endl;
+    cout << naz[i] << ": " << tabsum[i] << endl;
 }
 
 void zad2(){
@@ -62,14 +62,14 @@ void zad2(){
         }
     }
  }
- out << "Zadanie 2: " << endl;
+ cout << "Zadanie 2: " << endl;
  for(i=0;i<nkom;i++)
-    out << "K" << i+1 << ": " << naz[maxnumer[i]] << endl;
+    cout << "K" << i+1 << ": " << naz[maxnumer[i]] << endl;
 }
 
 void zad3(){
     int i,j;
-    out << "Zadanie 3: " << endl;
+    cout << "Zadanie 3: " << endl;
     for(i=0;i<nokr;i++){
         fmandaty(tab[i],wyniki[i], 20, 5);
     }
@@ -82,12 +82,12 @@ void zad3(){
     }
  }
  for(i=0;i<nkom;i++)
-    out << "K" << i+1<< ": " << maxo[i]<< endl;
+    cout << "K" << i+1<< ": " << maxo[i]<< endl;
 }
 
 void zad4(){
     int i,j,k,pocz,tabR[nreg][nkom];
-    out << "Zadanie 4: " << endl;
+    cout << "Zadanie 4: " << endl;
     for(i=0;i<nreg;i++){
         for(j=0;j<nkom;j++) tabR[i][j]=0;
         pocz=i*5;
@@ -108,12 +108,12 @@ void zad4(){
         sumReg[i]+= wynReg[j][i];
     }
  }
- out << "Standardowy: " << endl;
+ cout << "Standardowy: " << endl;
  for(i=0;i<nkom;i++)
-    out << "K" << i+1 <<": "<< sum[i]<<endl;
- out << "Regionalny: " << endl;
+    cout << "K" << i+1 <<": "<< sum[i]<<endl;
+ cout << "Regionalny: " << endl;
  for(i=0;i<nkom;i++)
-    out << "K" << i+1 <<": "<< sumReg[i]<<endl;
+    cout << "K" << i+1 <<": "<< sumReg[i]<<endl;
  }
 
 void zad5(){
@@ -122,7 +122,7 @@ void zad5(){
     int mandatow=20;
     int lmandatow[3]={20,40,100};
     int i,j;
-    out << "Zadanie 5: " << endl;
+    cout << "Zadanie 5: " << endl;
     for(j=0;j<3;j++){
         mandatow=lmandatow[j];
         for(i=1;i<=glosow/2; i++){
@@ -130,7 +130,7 @@ void zad5(){
             testin[1]=glosow-i;
             fmandaty(testin,testout, mandatow, 2);
             if (testout[0]==testout[1]){
-                out << "Dla m="<< mandatow/2 <<": " << i << endl;
+                cout << "Dla m="<< mandatow/2 <<": " << i << endl;
                 break;
             }
         }
@@ -141,7 +141,7 @@ int main(){
    int i,j;
 	ifstream in;
 	in.open("dane_wybory.txt");
-	out.open("wyniki_wybory.txt");
+	//out.open("wyniki_wybory.txt");
     int ile = nokr;
     for(i=0;i<ile;i++){
         in >> naz[i];
@@ -155,7 +155,7 @@ int main(){
     zad3();
     zad4();
     zad5();
-    out.close();
+    //out.close();
     return 0;
 }
 </pre>
