@@ -42,3 +42,6 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 26.03.2020
 [Rozwiązanie do zadania wybory w C++](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-zadania-wybory-w-C--)
+
+26.03.2020
+[Rozwiązanie do zadania GPW](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Gie%C5%82da-papier%C3%B3w-warto%C5%9Bciowych)
