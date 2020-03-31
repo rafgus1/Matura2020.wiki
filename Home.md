@@ -50,3 +50,6 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 26.03.2020
 [Rozwiązanie do zadania Hasła w języku Python](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Has%C5%82a-w-j%C4%99zyku-Python)
+
+26.03.2020
+[Rozwiązanie do zadania Hasła w języku C++](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Has%C5%82a-e-C--)
