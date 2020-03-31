@@ -1,10 +1,11 @@
-<pre>
-#include<iostream>
-#include<string>
-#include<algorithm>
-#include<vector>
-#include<set>
-#include<ctype.h>
+<pre><code>
+
+#include <iostream>
+#include <string>
+#include <algorithm>
+#include <vector>
+#include <set>
+#include <ctype.h>
 using namespace std;
 
 bool zawiera_same_cyfry(string s)
