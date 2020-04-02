@@ -1,4 +1,4 @@
-[Pliki do zadania](https://github.com/rafgus1/Matura2020/blob/master/rentgen.png)
+[Pliki do zadania](https://github.com/rafgus1/Matura2020/blob/master/rentgen.zip)
 
 ![](https://github.com/rafgus1/Matura2020/blob/master/str1.png)
 ![](https://github.com/rafgus1/Matura2020/blob/master/str2.png)
