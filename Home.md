@@ -1,3 +1,8 @@
+Wszelkie pytania dotyczące zadań kierujcie na poniższy adres:
+
+**r.michalowski@pb.edu.pl**
+
+
 Poniżej zamieszczone będą zadania do pracy zdalnej
 
 **Zadanie z dnia 12.03.2020 do rozwiązania za pomocą języka programowania lub excel**
