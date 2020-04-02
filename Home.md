@@ -58,3 +58,6 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 02.04.2020
 [Zadanie MaturaSport](https://github.com/rafgus1/Matura2020/wiki/Zadanie-MaturaSport)
+
+02.04.2020
+[Zadanie Portal społecznościowy](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Portal-spo%C5%82eczno%C5%9Bciowy)
