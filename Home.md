@@ -53,3 +53,8 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 26.03.2020
 [Rozwiązanie do zadania Hasła w języku C++](https://github.com/rafgus1/Matura2020/wiki/Rozwi%C4%85zanie-do-zadania-Has%C5%82a-e-C--)
+
+**Zadania z dnia 02.04.2020 do rozwiązania z wykorzystaniem Access lub innych narzędzi**
+
+02.04.2020
+[Zadanie MaturaSport]()
