@@ -64,3 +64,6 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 02.04.2020
 [Zadanie Rentgenodiagnostyka](https://github.com/rafgus1/Matura2020/wiki/Zadanie-Rentgenodiagnostyka)
+
+02.04.2020
+[Zadanie NFZ](https://github.com/rafgus1/Matura2020/wiki/Zadanie-NFZ)
