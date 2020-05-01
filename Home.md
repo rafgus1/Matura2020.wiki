@@ -81,4 +81,4 @@ Rozwiązania do zadań z dnia 12.03.2020**
 30.04.2020
 [Zadanie podobne napisy](https://github.com/rafgus1/Matura2020/wiki/30.04.2020-Zadanie-podobne-napisy)
 
-`<iframe width="853" height="480" src="https://web.microsoftstream.com/embed/video/59c296b5-07b0-4798-b3ab-7a1f9772718e?autoplay=false&amp;showinfo=true" allowfullscreen style="border:none;"></iframe>`
+[Link do nagrania wideo ze spotkania w dniu 30.04.2020](https://web.microsoftstream.com/video/59c296b5-07b0-4798-b3ab-7a1f9772718e)
