@@ -72,3 +72,6 @@ Rozwiązania do zadań z dnia 12.03.2020**
 
 02.04.2020
 [Zadanie NFZ](https://github.com/rafgus1/Matura2020/wiki/Zadanie-NFZ)
+
+**e-Konsultacje 30.04.2020 17:00 - 19:15**
+30.04.2020 [Zadanie statystyki tekstu](https://github.com/rafgus1/Matura2020/wiki/30.04.2020-Zadanie-statystyki-tekstu)
